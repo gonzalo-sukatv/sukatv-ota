@@ -1,9 +1,9 @@
 {
-  "versionCode": 255,
-  "versionName": "2.1.97",
-  "updatedAt": "2026-11-27 23:53:52",
+  "versionCode": 256,
+  "versionName": "2.1.98",
+  "updatedAt": "2026-11-28 15:10:48",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1795834432594,
+  "catalogUpdatedAt": 1795889447944,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.97: Soporte dinámico global para todos los dominios rotativos Byse/FileMoon (bysezoxexe.com y futuros), poda automática de servidores SD (Vidara 256p/360p/480p), rips degradados (22.46 fps / <1.38 Mbps) y enlaces 404 (StreamTape/SaveFiles/FileMoon) cuando hay servidores HD limpios, y refuerzo de detección de idioma en Repelis24 y Dondever.\n\nContenido añadido:\n• Actualización general del catálogo",
-  "releaseNotes": "v2.1.97: Soporte dinámico global para todos los dominios rotativos Byse/FileMoon (bysezoxexe.com y futuros), poda automática de servidores SD (Vidara 256p/360p/480p), rips degradados (22.46 fps / <1.38 Mbps) y enlaces 404 (StreamTape/SaveFiles/FileMoon) cuando hay servidores HD limpios, y refuerzo de detección de idioma en Repelis24 y Dondever.\n\nContenido añadido:\n• Actualización general del catálogo"
+  "changelog": "v2.1.98: Carga ultrarrápida y detección inmediata de estado offline en canales de TV -> Streaming y Radio (y canales en vivo de YouTube): elimina las consultas redundantes sobre VODs archivados, quita los bucles de reintento y el cartel \"Reconectando señal...\" al fallar la carga inicial, y muestra directamente el logo del canal con \"Sin transmisión en vivo en este momento\" tanto en la guía TV como en pantalla completa.\n\nContenido añadido:\n• Actualización general del catálogo",
+  "releaseNotes": "v2.1.98: Carga ultrarrápida y detección inmediata de estado offline en canales de TV -> Streaming y Radio (y canales en vivo de YouTube): elimina las consultas redundantes sobre VODs archivados, quita los bucles de reintento y el cartel \"Reconectando señal...\" al fallar la carga inicial, y muestra directamente el logo del canal con \"Sin transmisión en vivo en este momento\" tanto en la guía TV como en pantalla completa.\n\nContenido añadido:\n• Actualización general del catálogo"
 }
