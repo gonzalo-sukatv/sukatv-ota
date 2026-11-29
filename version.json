@@ -1,9 +1,9 @@
 {
-  "versionCode": 256,
-  "versionName": "2.1.98",
-  "updatedAt": "2026-11-28 15:10:48",
+  "versionCode": 257,
+  "versionName": "2.1.99",
+  "updatedAt": "2026-11-29 17:45:00",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1795889447944,
+  "catalogUpdatedAt": 1795985100260,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -19,7 +19,7 @@
     "added": [],
     "postersUpdated": [],
     "deleted": [],
-    "linksUpdated": [],
+    "linksUpdated": ["ESPN ARG Premium"],
     "modified": []
   },
   "changelog": "v2.1.98: Carga ultrarrápida y detección inmediata de estado offline en canales de TV -> Streaming y Radio (y canales en vivo de YouTube): elimina las consultas redundantes sobre VODs archivados, quita los bucles de reintento y el cartel \"Reconectando señal...\" al fallar la carga inicial, y muestra directamente el logo del canal con \"Sin transmisión en vivo en este momento\" tanto en la guía TV como en pantalla completa.\n\nContenido añadido:\n• Actualización general del catálogo",
