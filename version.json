@@ -1,9 +1,9 @@
 {
   "versionCode": 259,
   "versionName": "2.1.101",
-  "updatedAt": "2026-11-29 18:03:43",
+  "updatedAt": "2026-11-29 19:44:40",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1795986222797,
+  "catalogUpdatedAt": 1795992280882,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -16,12 +16,14 @@
     "universal": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk"
   },
   "changes": {
-    "added": [],
+    "added": [
+      "DAZN F1 en TV → Fútbol (1080p, sin PC)"
+    ],
     "postersUpdated": [],
     "deleted": [],
-    "linksUpdated": ["ESPN ARG Premium"],
+    "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.100: Respeta todas las fuentes/espejos secundarios (mirrorUrls y backupStreamUrl) añadidos desde el Gestor de Catálogo en todos los canales de TV — incluido el canal #6 de Fútbol (ESPN ARG Premium), América TV, Telefuturo y los canales ESPN — eliminando el bloqueo fijo que ocultaba la Fuente 2 y forzando la resincronización automática de SQLite.\n\nContenido añadido:\n• Actualización general del catálogo",
-  "releaseNotes": "v2.1.100: Respeta todas las fuentes/espejos secundarios (mirrorUrls y backupStreamUrl) añadidos desde el Gestor de Catálogo en todos los canales de TV — incluido el canal #6 de Fútbol (ESPN ARG Premium), América TV, Telefuturo y los canales ESPN — eliminando el bloqueo fijo que ocultaba la Fuente 2 y forzando la resincronización automática de SQLite.\n\nContenido añadido:\n• Actualización general del catálogo"
+  "changelog": "v2.1.101: Añadido DAZN F1 en TV → Fútbol. Señal directa 1080p sin depender de la PC, con espejo de respaldo y reconexión automática.",
+  "releaseNotes": "v2.1.101: Añadido DAZN F1 en TV → Fútbol. Señal directa 1080p sin depender de la PC, con espejo de respaldo y reconexión automática."
 }
