@@ -1,9 +1,9 @@
 {
-  "versionCode": 259,
-  "versionName": "2.1.101",
-  "updatedAt": "2026-11-29 19:52:05",
+  "versionCode": 261,
+  "versionName": "2.1.103",
+  "updatedAt": "2026-11-30 09:38:02",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1795992725375,
+  "catalogUpdatedAt": 1796042282287,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -16,12 +16,12 @@
     "universal": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk"
   },
   "changes": {
-    "added": ["DAZN F1"],
+    "added": [],
     "postersUpdated": [],
     "deleted": [],
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.101: Añadido DAZN F1 en TV → Fútbol. Señal directa 1080p sin depender de la PC, con espejo de respaldo y reconexión automática.",
-  "releaseNotes": "v2.1.101: Añadido DAZN F1 en TV → Fútbol. Señal directa 1080p sin depender de la PC, con espejo de respaldo y reconexión automática."
+  "changelog": "v2.1.103: Decodificador de audio MP2 (MPEG-1/2 Layer II, audio/mpeg-L2) nativo en Kotlin integrado en ExoPlayer (HLS y MPEG-TS/MKV): soluciona el audio mudo en señales DVB / Astra Cesbo como la Señal 2 de ESPN ARG Premium y cualquier otro canal con pista MP2 en Chromecast 4 y Android TV, con 0 librerías externas y consumo mínimo de CPU/RAM.\n\nContenido añadido:\n• Actualización general del catálogo",
+  "releaseNotes": "v2.1.103: Decodificador de audio MP2 (MPEG-1/2 Layer II, audio/mpeg-L2) nativo en Kotlin integrado en ExoPlayer (HLS y MPEG-TS/MKV): soluciona el audio mudo en señales DVB / Astra Cesbo como la Señal 2 de ESPN ARG Premium y cualquier otro canal con pista MP2 en Chromecast 4 y Android TV, con 0 librerías externas y consumo mínimo de CPU/RAM.\n\nContenido añadido:\n• Actualización general del catálogo"
 }
