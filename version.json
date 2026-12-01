@@ -1,9 +1,9 @@
 {
   "versionCode": 266,
   "versionName": "2.1.108",
-  "updatedAt": "2026-11-30 19:43:22",
+  "updatedAt": "2026-11-30 23:30:12",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796078601755,
+  "catalogUpdatedAt": 1796092212142,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -19,7 +19,7 @@
     "added": [],
     "postersUpdated": [],
     "deleted": [],
-    "linksUpdated": [],
+    "linksUpdated": ["América TV"],
     "modified": []
   },
   "changelog": "v2.1.108: Solución definitiva global para aparición garantizada y reproducción continua sin trabas en el servidor Vimeus (Películas, Series y Anime):\n• Aparición garantizada del servidor Vimeus: unificación single-flight por título entre CinRoom y PelisJuanita (evita llamadas duplicadas simultáneas que disparaban el tarpit anti-flood de 12–24 s por IP en vimeus.net), eliminación de la caché negativa de 20 min ante timeouts y preservación garantizada del contenedor Vimeus en lista/menú con expansión bajo demanda (hasta 22 s al pulsarlo).\n• Reproducción continua 100% fluida sin congelamientos: nuevo Handoff Streaming Cero-Bloqueo sobre 2 sockets Keep-Alive calientes en Vimeus (`seg[N]` + `seg[N+1]`), absorbiendo el cierre de socket nginx tras 8 s inactivos, el slow-start TCP a 300 ms RTT y los errores HTTP 500 esporádicos sin vaciar jamás el buffer, manteniendo el adelanto/retroceso rápido.\n• Bitrate Adaptativo (ABR) habilitado en Vimeus (arranca siempre en 720p/1080p HD y adapta suavemente a 480p en microcaídas de Wi-Fi igual que la web sin congelar la imagen) y reducción de ~72% de asignaciones GC en Chromecast 4 (buffer predimensionado exacto por Content-Length + caché de retroceso 1-slot de 2.8 MB cero-copia).",
