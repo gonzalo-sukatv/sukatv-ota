@@ -1,9 +1,9 @@
 {
-  "versionCode": 274,
-  "versionName": "2.1.116",
-  "updatedAt": "2026-12-07 12:36:23",
+  "versionCode": 275,
+  "versionName": "2.1.117",
+  "updatedAt": "2026-12-07 12:55:08",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796657783709,
+  "catalogUpdatedAt": 1796658908387,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -19,9 +19,9 @@
     "added": [],
     "postersUpdated": [],
     "deleted": [],
-    "linksUpdated": ["Crónica TV"],
+    "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.116: Integración completa del nuevo Servidor 1 de PelisJuanita (Flow Argentina HD con ClearKey nativo) + Fullscreen 0 ms sin recarga:\n• Restauración 100% en vivo de Fox Sports 2, HBO Signature, HBO Mundi, HBO Pop (señal real), Disney Junior (señal Argentina), Nickelodeon (señal cable real) y Discovery Kids en HD (~2.4-3.4 MB/s).\n• Fútbol (18/18), Cine (24/24) e Infantil (10/10): 167/167 señales verificadas en vivo con descarga real de segmentos de video, eliminando todos los enlaces caídos/geo-bloqueados (`msvhub/izzigo`, `m6foot`, `la18hd`, `streamxhd`, `streamx723`).\n• Multipremier reparado sin cortes (`onnethn` HD 3.2x tiempo real + `servers/m3u.php` 2.0x) y extractor Flow actualizado con soporte para las nuevas variantes `SA_Live_dash_cenc` y `sa_dash_full_e_*` + 4 nuevas claves (TNT Sports, Star Channel, Universal TV, Sony).\n• Fullscreen instantáneo sin recarga al pasar de vista previa a pantalla completa y viceversa.",
-  "releaseNotes": "v2.1.116: Integración completa del nuevo Servidor 1 de PelisJuanita (Flow Argentina HD con ClearKey nativo) + Fullscreen 0 ms sin recarga:\n• Restauración 100% en vivo de Fox Sports 2, HBO Signature, HBO Mundi, HBO Pop (señal real), Disney Junior (señal Argentina), Nickelodeon (señal cable real) y Discovery Kids en HD (~2.4-3.4 MB/s).\n• Fútbol (18/18), Cine (24/24) e Infantil (10/10): 167/167 señales verificadas en vivo con descarga real de segmentos de video, eliminando todos los enlaces caídos/geo-bloqueados (`msvhub/izzigo`, `m6foot`, `la18hd`, `streamxhd`, `streamx723`).\n• Multipremier reparado sin cortes (`onnethn` HD 3.2x tiempo real + `servers/m3u.php` 2.0x) y extractor Flow actualizado con soporte para las nuevas variantes `SA_Live_dash_cenc` y `sa_dash_full_e_*` + 4 nuevas claves (TNT Sports, Star Channel, Universal TV, Sony).\n• Fullscreen instantáneo sin recarga al pasar de vista previa a pantalla completa y viceversa."
+  "changelog": "v2.1.117: Reparación de Crónica TV (canal 9 de Canales Argentina) y streams en vivo de YouTube con aviso de contenido sensible (`&rco=1` / `CONTENT_CHECK_REQUIRED`):\n• Se agregan los parámetros `contentCheckOk=true` y `racyCheckOk=true` en el extractor YouTube Live (`ANDROID` + respaldo automático `VISIONOS`) y soporte ampliado de URLs `youtube.com/live/` y `watch?...&v=`.\n• Crónica TV (`hw4uHyct4vg`) restaurado en vivo hasta 1080p 30fps con reproducción inmediata.",
+  "releaseNotes": "v2.1.117: Reparación de Crónica TV (canal 9 de Canales Argentina) y streams en vivo de YouTube con aviso de contenido sensible (`&rco=1` / `CONTENT_CHECK_REQUIRED`):\n• Se agregan los parámetros `contentCheckOk=true` y `racyCheckOk=true` en el extractor YouTube Live (`ANDROID` + respaldo automático `VISIONOS`) y soporte ampliado de URLs `youtube.com/live/` y `watch?...&v=`.\n• Crónica TV (`hw4uHyct4vg`) restaurado en vivo hasta 1080p 30fps con reproducción inmediata."
 }
