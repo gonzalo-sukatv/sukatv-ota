@@ -1,9 +1,9 @@
 {
-  "versionCode": 280,
-  "versionName": "2.1.122",
-  "updatedAt": "2026-12-07 17:49:18",
+  "versionCode": 281,
+  "versionName": "2.1.123",
+  "updatedAt": "2026-12-07 17:58:14",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796676558327,
+  "catalogUpdatedAt": 1796677094536,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.122: Biblioteca Google Drive estilo VidHub/SukaTV con fichas IMDb + renombrado manteniendo OK:\n• Menú de Drive idéntico al resto de la app: filas horizontales de Películas, Series, Animaciones y Otros videos con pósters, rating IMDb, sinopsis, agrupación automática de temporadas/episodios y vista opcional de Carpetas.\n• Mantené presionado OK sobre cualquier póster o episodio para modificar su nombre (o pegar un código IMDb `tt...`) y re-identificarlo al instante.\n• `drive-auth.html` con redirección directa al login de Google al escanear el QR.",
-  "releaseNotes": "v2.1.122: Biblioteca Google Drive estilo VidHub/SukaTV con fichas IMDb + renombrado manteniendo OK:\n• Menú de Drive idéntico al resto de la app: filas horizontales de Películas, Series, Animaciones y Otros videos con pósters, rating IMDb, sinopsis, agrupación automática de temporadas/episodios y vista opcional de Carpetas.\n• Mantené presionado OK sobre cualquier póster o episodio para modificar su nombre (o pegar un código IMDb `tt...`) y re-identificarlo al instante.\n• `drive-auth.html` con redirección directa al login de Google al escanear el QR."
+  "changelog": "v2.1.123: Corrección crítica de arranque en Chromecast 4 / Android TV + Biblioteca Google Drive IMDb:\n• Corregido cierre instantáneo al abrir la app causado por expresión regular incompatible con el motor ICU de Android en el parseador de Drive + inicialización diferida (`by lazy`) de todo el módulo Drive para arranque en 0 ms.\n• Menú Drive con filas de Películas, Series, Animaciones y renombrado manteniendo presionado OK.",
+  "releaseNotes": "v2.1.123: Corrección crítica de arranque en Chromecast 4 / Android TV + Biblioteca Google Drive IMDb:\n• Corregido cierre instantáneo al abrir la app causado por expresión regular incompatible con el motor ICU de Android en el parseador de Drive + inicialización diferida (`by lazy`) de todo el módulo Drive para arranque en 0 ms.\n• Menú Drive con filas de Películas, Series, Animaciones y renombrado manteniendo presionado OK."
 }
