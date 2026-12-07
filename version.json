@@ -1,9 +1,9 @@
 {
-  "versionCode": 279,
-  "versionName": "2.1.121",
-  "updatedAt": "2026-12-07 17:13:17",
+  "versionCode": 280,
+  "versionName": "2.1.122",
+  "updatedAt": "2026-12-07 17:49:18",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796674397391,
+  "catalogUpdatedAt": 1796676558327,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.121: Vinculación Google Drive en 1 toque (cero códigos para pegar en el celular):\n• Credenciales OAuth de SukaTV Drive integradas de forma segura dentro del APK: cualquier familiar solo escanea el QR, elige su cuenta de Google y ve sus videos MKV/MP4/MOV/AVI al instante.\n• Botón Drive oculto al lado derecho de Buscar (mantener presionado \"Ver más tarde\" durante 10 segundos).",
-  "releaseNotes": "v2.1.121: Vinculación Google Drive en 1 toque (cero códigos para pegar en el celular):\n• Credenciales OAuth de SukaTV Drive integradas de forma segura dentro del APK: cualquier familiar solo escanea el QR, elige su cuenta de Google y ve sus videos MKV/MP4/MOV/AVI al instante.\n• Botón Drive oculto al lado derecho de Buscar (mantener presionado \"Ver más tarde\" durante 10 segundos)."
+  "changelog": "v2.1.122: Biblioteca Google Drive estilo VidHub/SukaTV con fichas IMDb + renombrado manteniendo OK:\n• Menú de Drive idéntico al resto de la app: filas horizontales de Películas, Series, Animaciones y Otros videos con pósters, rating IMDb, sinopsis, agrupación automática de temporadas/episodios y vista opcional de Carpetas.\n• Mantené presionado OK sobre cualquier póster o episodio para modificar su nombre (o pegar un código IMDb `tt...`) y re-identificarlo al instante.\n• `drive-auth.html` con redirección directa al login de Google al escanear el QR.",
+  "releaseNotes": "v2.1.122: Biblioteca Google Drive estilo VidHub/SukaTV con fichas IMDb + renombrado manteniendo OK:\n• Menú de Drive idéntico al resto de la app: filas horizontales de Películas, Series, Animaciones y Otros videos con pósters, rating IMDb, sinopsis, agrupación automática de temporadas/episodios y vista opcional de Carpetas.\n• Mantené presionado OK sobre cualquier póster o episodio para modificar su nombre (o pegar un código IMDb `tt...`) y re-identificarlo al instante.\n• `drive-auth.html` con redirección directa al login de Google al escanear el QR."
 }
