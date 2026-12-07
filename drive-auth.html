@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+  <title>SukaTV • Vincular Google Drive</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root {
+      --bg: #080c14;
+      --card: #111827;
+      --border: #1f2937;
+      --emerald: #10b981;
+      --sky: #38bdf8;
+      --amber: #f59e0b;
+      --danger: #f87171;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #111c32 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 470px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .logo-pill {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+    }
+    .sub {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .tv-badge {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 12px;
+      padding: 10px 13px;
+      margin: 14px 0;
+      font-size: 13px;
+    }
+    .tv-badge code {
+      color: var(--sky);
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .box {
+      background: #0b111e;
+      border: 1px solid #1e293b;
+      border-radius: 12px;
+      padding: 14px;
+      margin: 12px 0;
+    }
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #cbd5e1;
+      margin: 8px 0 5px;
+    }
+    input {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 9px;
+      border: 1px solid #334155;
+      background: #060911;
+      color: #fff;
+      font-size: 13.5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    input:focus {
+      outline: none;
+      border-color: var(--emerald);
+    }
+    .btn {
+      width: 100%;
+      padding: 13px 16px;
+      border: none;
+      border-radius: 11px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+    .btn-primary {
+      background: var(--emerald);
+      color: #04120c;
+    }
+    .btn-secondary {
+      background: #1e293b;
+      color: #e2e8f0;
+      font-size: 13px;
+      padding: 10px 14px;
+    }
+    .btn-link {
+      background: transparent;
+      color: var(--sky);
+      border: 1px dashed rgba(56, 189, 248, 0.45);
+      font-size: 12.5px;
+      padding: 9px 12px;
+    }
+    .status {
+      border-radius: 11px;
+      padding: 12px;
+      font-size: 13.5px;
+      line-height: 1.45;
+      margin: 12px 0;
+    }
+    .status.info {
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #e0f2fe;
+    }
+    .status.ok {
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #d1fae5;
+    }
+    .status.err {
+      background: rgba(248, 113, 113, 0.14);
+      border: 1px solid rgba(248, 113, 113, 0.45);
+      color: #fee2e2;
+    }
+    .uri-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 6px;
+    }
+    .uri-row input {
+      font-size: 11.5px;
+      padding: 8px 10px;
+      color: var(--sky);
+    }
+    .uri-row button {
+      width: auto;
+      margin: 0;
+      white-space: nowrap;
+      padding: 8px 12px;
+      font-size: 12px;
+    }
+    .hint {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.45;
+      margin: 8px 0 0;
+    }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo-pill">☁️</div>
+      <div>
+        <h1>SukaTV • Google Drive</h1>
+        <div class="sub">Vinculación privada OAuth 2.0 (solo lectura de videos)</div>
+      </div>
+    </div>
+
+    <div id="tvBadge" class="tv-badge hidden">
+      <span>📺 TV en red local: <code id="tvHostLabel"></code></span>
+      <span>PIN <code id="tvPinLabel"></code></span>
+    </div>
+
+    <div id="statusBox" class="status info hidden"></div>
+
+    <!-- Vista 1: Inicio de autorización OAuth -->
+    <div id="startView" class="hidden">
+      <div id="credsPanel" class="box hidden">
+        <div style="font-weight:700;font-size:13.5px;margin-bottom:4px;color:#38bdf8;">
+          🔑 Credenciales de tu proyecto Google Cloud (1 sola vez)
+        </div>
+        <div class="hint" style="margin-top:0;">
+          Pegá tu <b>Client ID</b> y <b>Client Secret</b> de tipo <i>Aplicación web</i>. Se guardan solo en tu celular (o podés dejarlos fijos en este archivo <code>drive-auth.html</code>).
+        </div>
+        <label for="cidInput">Google OAuth Client ID</label>
+        <input id="cidInput" placeholder="1234567890-xxxxx.apps.googleusercontent.com" autocomplete="off">
+
+        <label for="csInput">Google OAuth Client Secret</label>
+        <input id="csInput" placeholder="GOCSPX-..." autocomplete="off">
+
+        <label>URI de redireccionamiento autorizado (copiá esto en Google Cloud):</label>
+        <div class="uri-row">
+          <input id="redirectUriBox" readonly>
+          <button type="button" class="btn btn-secondary" id="copyUriBtn">Copiar</button>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary" id="googleLoginBtn">
+        🔐 Continuar con Google Drive
+      </button>
+
+      <button type="button" class="btn btn-link" id="toggleCredsBtn">
+        ⚙️ Configurar / editar Client ID y Secret
+      </button>
+
+      <p class="hint">
+        SukaTV solicita únicamente permiso <code>drive.readonly</code> (solo lectura). Nunca modifica ni borra archivos, y las credenciales se envían directo por tu Wi-Fi local al TV sin pasar por servidores de terceros.
+      </p>
+    </div>
+
+    <!-- Vista 2: Envío automático del código al TV -->
+    <div id="handoffView" class="hidden">
+      <div class="status ok">
+        ✅ Google autorizó el acceso correctamente. Enviando credenciales al televisor por tu red Wi-Fi local...
+      </div>
+      <a id="manualPairLink" class="btn btn-primary" href="#">
+        📲 Enviar vínculo al TV ahora
+      </a>
+      <p class="hint">
+        Si tu navegador no redirigió automáticamente, tocá el botón verde de arriba. Asegurate de seguir conectado a la misma red Wi-Fi que tu Chromecast / Android TV.
+      </p>
+    </div>
+
+    <!-- Vista 3: Página abierta sin QR -->
+    <div id="noQrView" class="hidden">
+      <div class="status info">
+        Para vincular tu cuenta, abrí <b>SukaTV</b> en tu televisor, mantené apretado <b>Ver más tarde</b> durante <b>10 segundos</b> para mostrar el botón <b>Drive</b> al lado de <b>Buscar</b>, entrá a <b>Drive</b> y escaneá el código QR con tu celular.
+      </div>
+      <button type="button" class="btn btn-link" id="preConfigBtn">
+        🔑 Precargar Client ID y Secret en este celular
+      </button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // =========================================================================
+      // OPCIONAL: Pegá acá tus credenciales de Google Cloud si querés que
+      // cualquier celular que escanee el QR vincule sin escribir nada.
+      // Si los dejás vacíos, esta página te permite pegarlos una sola vez
+      // desde el celular y los recuerda en localStorage.
+      // =========================================================================
+      const DEFAULT_CLIENT_ID = "";
+      const DEFAULT_CLIENT_SECRET = "";
+
+      const STORAGE_CID = "sukatv_gdrive_client_id";
+      const STORAGE_CS = "sukatv_gdrive_client_secret";
+      const SESSION_TV = "sukatv_gdrive_tv_host";
+      const SESSION_PIN = "sukatv_gdrive_tv_pin";
+      const DRIVE_SCOPE = "https://www.googleapis.com/auth/drive.readonly";
+
+      const redirectUri = window.location.origin + window.location.pathname;
+      const params = new URLSearchParams(window.location.search);
+
+      const tvBadge = document.getElementById("tvBadge");
+      const tvHostLabel = document.getElementById("tvHostLabel");
+      const tvPinLabel = document.getElementById("tvPinLabel");
+      const statusBox = document.getElementById("statusBox");
+      const startView = document.getElementById("startView");
+      const credsPanel = document.getElementById("credsPanel");
+      const handoffView = document.getElementById("handoffView");
+      const noQrView = document.getElementById("noQrView");
+      const cidInput = document.getElementById("cidInput");
+      const csInput = document.getElementById("csInput");
+      const redirectUriBox = document.getElementById("redirectUriBox");
+      const copyUriBtn = document.getElementById("copyUriBtn");
+      const googleLoginBtn = document.getElementById("googleLoginBtn");
+      const toggleCredsBtn = document.getElementById("toggleCredsBtn");
+      const manualPairLink = document.getElementById("manualPairLink");
+      const preConfigBtn = document.getElementById("preConfigBtn");
+
+      redirectUriBox.value = redirectUri;
+
+      function showStatus(msg, kind) {
+        statusBox.textContent = msg;
+        statusBox.className = "status " + (kind || "info");
+        statusBox.classList.remove("hidden");
+      }
+
+      function getSavedCid() {
+        return (DEFAULT_CLIENT_ID || localStorage.getItem(STORAGE_CID) || "").trim();
+      }
+
+      function getSavedCs() {
+        return (DEFAULT_CLIENT_SECRET || localStorage.getItem(STORAGE_CS) || "").trim();
+      }
+
+      function encodeState(obj) {
+        const json = JSON.stringify(obj);
+        return btoa(unescape(encodeURIComponent(json)))
+          .replace(/\+/g, "-")
+          .replace(/\//g, "_")
+          .replace(/=+$/, "");
+      }
+
+      function decodeState(raw) {
+        try {
+          let b64 = raw.replace(/-/g, "+").replace(/_/g, "/");
+          while (b64.length % 4) b64 += "=";
+          const json = decodeURIComponent(escape(atob(b64)));
+          return JSON.parse(json);
+        } catch (_) {
+          return null;
+        }
+      }
+
+      function isValidLanHost(hostPort) {
+        return /^[a-zA-Z0-9.\-]+:\d{2,5}$/.test(hostPort || "");
+      }
+
+      copyUriBtn.addEventListener("click", function () {
+        redirectUriBox.select();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(redirectUri).then(function () {
+            copyUriBtn.textContent = "Copiado ✓";
+            setTimeout(function () { copyUriBtn.textContent = "Copiar"; }, 1800);
+          });
+        } else {
+          document.execCommand("copy");
+          copyUriBtn.textContent = "Copiado ✓";
+        }
+      });
+
+      toggleCredsBtn.addEventListener("click", function () {
+        credsPanel.classList.toggle("hidden");
+      });
+
+      cidInput.value = getSavedCid();
+      csInput.value = getSavedCs();
+
+      // 1. ¿Volvimos de Google con error?
+      const oauthError = params.get("error");
+      if (oauthError) {
+        showStatus("Google canceló o rechazó la autorización: " + oauthError + ". Volvé a escanear el QR en el TV.", "err");
+        noQrView.classList.remove("hidden");
+        return;
+      }
+
+      // 2. ¿Volvimos de Google con authorization code?
+      const authCode = params.get("code");
+      const rawState = params.get("state");
+      if (authCode) {
+        const parsedState = decodeState(rawState || "");
+        const tvHost = (parsedState && parsedState.t) || sessionStorage.getItem(SESSION_TV) || "";
+        const tvPin = (parsedState && parsedState.p) || sessionStorage.getItem(SESSION_PIN) || "";
+        const cid = getSavedCid();
+        const cs = getSavedCs();
+
+        if (!isValidLanHost(tvHost) || !tvPin) {
+          showStatus("Se perdió la dirección del TV en la sesión. Escaneá el código QR nuevamente desde SukaTV.", "err");
+          noQrView.classList.remove("hidden");
+          return;
+        }
+        if (!cid) {
+          showStatus("Falta el Google Client ID en este navegador. Configuralo primero y volvé a escanear el QR.", "err");
+          startView.classList.remove("hidden");
+          credsPanel.classList.remove("hidden");
+          return;
+        }
+
+        tvHostLabel.textContent = tvHost;
+        tvPinLabel.textContent = tvPin;
+        tvBadge.classList.remove("hidden");
+
+        const pairParams = new URLSearchParams();
+        pairParams.set("pin", tvPin);
+        pairParams.set("code", authCode);
+        pairParams.set("cid", cid);
+        if (cs) pairParams.set("cs", cs);
+        pairParams.set("ruri", redirectUri);
+
+        const pairUrl = "http://" + tvHost + "/pair?" + pairParams.toString();
+        manualPairLink.href = pairUrl;
+        handoffView.classList.remove("hidden");
+
+        // Navegación top-level hacia la IP LAN del TV (evita bloqueo Mixed Content de fetch HTTPS->HTTP)
+        setTimeout(function () {
+          window.location.href = pairUrl;
+        }, 450);
+        return;
+      }
+
+      // 3. ¿Abrimos desde el QR del TV (?t=192.168.x.x:8976&p=1234)?
+      const qrHost = (params.get("t") || "").trim();
+      const qrPin = (params.get("p") || "").trim();
+      if (isValidLanHost(qrHost) && /^\d{4}$/.test(qrPin)) {
+        sessionStorage.setItem(SESSION_TV, qrHost);
+        sessionStorage.setItem(SESSION_PIN, qrPin);
+        tvHostLabel.textContent = qrHost;
+        tvPinLabel.textContent = qrPin;
+        tvBadge.classList.remove("hidden");
+        startView.classList.remove("hidden");
+
+        if (!getSavedCid()) {
+          credsPanel.classList.remove("hidden");
+        }
+
+        googleLoginBtn.addEventListener("click", function () {
+          const cid = cidInput.value.trim() || getSavedCid();
+          const cs = csInput.value.trim() || getSavedCs();
+          if (!cid || !cid.includes(".apps.googleusercontent.com")) {
+            credsPanel.classList.remove("hidden");
+            showStatus("Ingresá un Google OAuth Client ID válido (termina en .apps.googleusercontent.com).", "err");
+            return;
+          }
+          localStorage.setItem(STORAGE_CID, cid);
+          if (cs) {
+            localStorage.setItem(STORAGE_CS, cs);
+          }
+
+          const state = encodeState({ t: qrHost, p: qrPin });
+          const authUrl = new URL("https://accounts.google.com/o/oauth2/v2/auth");
+          authUrl.searchParams.set("client_id", cid);
+          authUrl.searchParams.set("redirect_uri", redirectUri);
+          authUrl.searchParams.set("response_type", "code");
+          authUrl.searchParams.set("scope", DRIVE_SCOPE);
+          authUrl.searchParams.set("access_type", "offline");
+          authUrl.searchParams.set("prompt", "consent");
+          authUrl.searchParams.set("include_granted_scopes", "true");
+          authUrl.searchParams.set("state", state);
+
+          window.location.href = authUrl.toString();
+        });
+        return;
+      }
+
+      // 4. Abierto directamente sin QR (permite precargar Client ID / Secret)
+      noQrView.classList.remove("hidden");
+      preConfigBtn.addEventListener("click", function () {
+        noQrView.classList.add("hidden");
+        startView.classList.remove("hidden");
+        credsPanel.classList.remove("hidden");
+        googleLoginBtn.textContent = "💾 Guardar credenciales en este celular";
+        googleLoginBtn.onclick = function () {
+          const cid = cidInput.value.trim();
+          const cs = csInput.value.trim();
+          if (!cid) {
+            showStatus("Pegá primero tu Google Client ID.", "err");
+            return;
+          }
+          localStorage.setItem(STORAGE_CID, cid);
+          if (cs) localStorage.setItem(STORAGE_CS, cs);
+          showStatus("Credenciales guardadas en este celular. Ahora escaneá el QR desde SukaTV.", "ok");
+        };
+      });
+    })();
+  </script>
+</body>
+</html>
