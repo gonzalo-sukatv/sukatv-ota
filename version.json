@@ -1,9 +1,9 @@
 {
-  "versionCode": 277,
-  "versionName": "2.1.119",
-  "updatedAt": "2026-12-07 15:29:09",
+  "versionCode": 278,
+  "versionName": "2.1.120",
+  "updatedAt": "2026-12-07 16:38:29",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796668149073,
+  "catalogUpdatedAt": 1796672309127,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -19,9 +19,9 @@
     "added": [],
     "postersUpdated": [],
     "deleted": [],
-    "linksUpdated": ["El último turno (tt2965466)"],
+    "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.119: Extractor nativo de VK Video (`vkvideo.ru` / `vk.com`) sin caducidad + servidores aditivos por código IMDb:\n• Pegá cualquier enlace de VK Video (ej. `https://vkvideo.ru/video-233525179_456239133`) en el Gestor de Catálogo y SukaTV extrae en <300 ms el stream HLS/MP4 HD fresco firmado con la propia IP del TV.\n• Soporte nativo de `customServerOverrides` por código IMDb/TMDB en Servidores Latino, Subtitulado y Castellano sin borrar servidores existentes.",
-  "releaseNotes": "v2.1.119: Extractor nativo de VK Video (`vkvideo.ru` / `vk.com`) sin caducidad + servidores aditivos por código IMDb:\n• Pegá cualquier enlace de VK Video (ej. `https://vkvideo.ru/video-233525179_456239133`) en el Gestor de Catálogo y SukaTV extrae en <300 ms el stream HLS/MP4 HD fresco firmado con la propia IP del TV.\n• Soporte nativo de `customServerOverrides` por código IMDb/TMDB en Servidores Latino, Subtitulado y Castellano sin borrar servidores existentes."
+  "changelog": "v2.1.120: Google Drive privado (solo videos MKV/MP4/MOV/AVI/WEBM/TS) con vinculación QR desde el celular:\n• Botón Drive oculto al lado derecho de Buscar: mantené presionado \"Ver más tarde\" durante 10 segundos para mostrarlo u ocultarlo.\n• Vinculación OAuth 2.0 por código QR (estilo VidHub) usando drive-auth.html en GitHub Pages + reproducción directa por hardware en ExoPlayer (multi-audio y subtítulos embebidos) con progreso guardado.",
+  "releaseNotes": "v2.1.120: Google Drive privado (solo videos MKV/MP4/MOV/AVI/WEBM/TS) con vinculación QR desde el celular:\n• Botón Drive oculto al lado derecho de Buscar: mantené presionado \"Ver más tarde\" durante 10 segundos para mostrarlo u ocultarlo.\n• Vinculación OAuth 2.0 por código QR (estilo VidHub) usando drive-auth.html en GitHub Pages + reproducción directa por hardware en ExoPlayer (multi-audio y subtítulos embebidos) con progreso guardado."
 }
