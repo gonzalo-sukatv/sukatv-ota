@@ -1,9 +1,9 @@
 {
-  "versionCode": 285,
-  "versionName": "2.1.127",
-  "updatedAt": "2026-12-07 20:14:29",
+  "versionCode": 286,
+  "versionName": "2.1.128",
+  "updatedAt": "2026-12-07 20:51:02",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796685269542,
+  "catalogUpdatedAt": 1796687462560,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.127: Nuevo diseño horizontal de ficha de títulos, capítulos enriquecidos en español y reparto completo:\n• Pestañas horizontales a ancho completo (Temporadas | Relacionados | Recomendados) con despliegue vertical hacia abajo.\n• Tarjetas anchas de episodios con miniatura oficial 16:9 limpia (sin botón central), etiqueta Cap. N que cambia a indicador giratorio al cargar, título oficial en español y sinopsis completa desde TMDB (con traducción automática de respaldo).\n• Reparto completo multi-temporada en series mediante TMDB aggregate_credits (7 actores con fotos) y tags de metadatos limpios sin recuadro gris.\n• Navegación D-Pad y encuadre exacto en píxeles sin recortes ni rebote azul al desplazarse, recordando pestaña e ítem activo en Relacionados y Recomendados.",
-  "releaseNotes": "v2.1.127: Nuevo diseño horizontal de ficha de títulos, capítulos enriquecidos en español y reparto completo:\n• Pestañas horizontales a ancho completo (Temporadas | Relacionados | Recomendados) con despliegue vertical hacia abajo.\n• Tarjetas anchas de episodios con miniatura oficial 16:9 limpia (sin botón central), etiqueta Cap. N que cambia a indicador giratorio al cargar, título oficial en español y sinopsis completa desde TMDB (con traducción automática de respaldo).\n• Reparto completo multi-temporada en series mediante TMDB aggregate_credits (7 actores con fotos) y tags de metadatos limpios sin recuadro gris.\n• Navegación D-Pad y encuadre exacto en píxeles sin recortes ni rebote azul al desplazarse, recordando pestaña e ítem activo en Relacionados y Recomendados."
+  "changelog": "v2.1.128: La usurpadora (1998) completa en máxima calidad + nueva ficha de detalles:\n• Añadidos los 102 capítulos completos y verificados en orden de La usurpadora (1998) más los 2 especiales de Más allá de la usurpadora desde OK.ru, con títulos oficiales y sinopsis en español de TMDB.\n• Extractor de OK.ru optimizado para seleccionar siempre la máxima resolución disponible desde el primer segundo (sin iniciar en 240p/144p).\n• Nuevo menú horizontal de ficha (Temporadas | Relacionados | Recomendados), tarjetas anchas de episodios limpias con indicador giratorio en Cap. N, reparto completo multi-temporada y tags sin recuadro gris.",
+  "releaseNotes": "v2.1.128: La usurpadora (1998) completa en máxima calidad + nueva ficha de detalles:\n• Añadidos los 102 capítulos completos y verificados en orden de La usurpadora (1998) más los 2 especiales de Más allá de la usurpadora desde OK.ru, con títulos oficiales y sinopsis en español de TMDB.\n• Extractor de OK.ru optimizado para seleccionar siempre la máxima resolución disponible desde el primer segundo (sin iniciar en 240p/144p).\n• Nuevo menú horizontal de ficha (Temporadas | Relacionados | Recomendados), tarjetas anchas de episodios limpias con indicador giratorio en Cap. N, reparto completo multi-temporada y tags sin recuadro gris."
 }
