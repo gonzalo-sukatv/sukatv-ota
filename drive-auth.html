@@ -436,13 +436,13 @@
           credsPanel.classList.remove("hidden");
         }
 
-        googleLoginBtn.addEventListener("click", function () {
+        function startGoogleOAuthRedirect(replaceHistory) {
           const cid = cleanToken(cidInput.value) || getSavedCid();
           const cs = cleanToken(csInput.value) || getSavedCs();
           if (!cid || !/^\d+-[a-zA-Z0-9_-]+\.apps\.googleusercontent\.com$/.test(cid)) {
             credsPanel.classList.remove("hidden");
             showStatus("Ingresá un Google OAuth Client ID válido (solo números-letras.apps.googleusercontent.com, sin espacios).", "err");
-            return;
+            return false;
           }
           if (cid !== DEFAULT_CLIENT_ID) {
             localStorage.setItem(STORAGE_CID, cid);
@@ -466,8 +466,28 @@
           authUrl.searchParams.set("include_granted_scopes", "true");
           authUrl.searchParams.set("state", state);
 
-          window.location.href = authUrl.toString();
+          if (replaceHistory) {
+            window.location.replace(authUrl.toString());
+          } else {
+            window.location.href = authUrl.toString();
+          }
+          return true;
+        }
+
+        googleLoginBtn.addEventListener("click", function () {
+          startGoogleOAuthRedirect(false);
         });
+
+        // Redirección directa a Google al escanear el QR (1 sola vez por PIN para no atrapar si el usuario vuelve atrás)
+        const autoKey = "sukatv_auto_oauth_" + qrPin;
+        const isManual = params.get("manual") === "1";
+        if (!isManual && getSavedCid() && !sessionStorage.getItem(autoKey)) {
+          sessionStorage.setItem(autoKey, "1");
+          showStatus("Abriendo inicio de sesión de Google automáticamente...", "info");
+          setTimeout(function () {
+            startGoogleOAuthRedirect(true);
+          }, 150);
+        }
         return;
       }
 
