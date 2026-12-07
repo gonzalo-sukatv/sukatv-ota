@@ -233,7 +233,7 @@
       </button>
 
       <button type="button" class="btn btn-link" id="toggleCredsBtn">
-        ⚙️ Configurar / editar Client ID y Secret
+        ⚙️ Opciones avanzadas (usar otro proyecto)
       </button>
 
       <p class="hint">
@@ -267,13 +267,9 @@
 
   <script>
     (function () {
-      // =========================================================================
-      // OPCIONAL: Pegá acá tus credenciales de Google Cloud si querés que
-      // cualquier celular que escanee el QR vincule sin escribir nada.
-      // Si los dejás vacíos, esta página te permite pegarlos una sola vez
-      // desde el celular y los recuerda en localStorage.
-      // =========================================================================
-      const DEFAULT_CLIENT_ID = "";
+      // Client ID público del proyecto SukaTV Drive (NO contiene ningún secreto:
+      // el Client Secret vive únicamente ofuscado adentro del APK de SukaTV).
+      const DEFAULT_CLIENT_ID = "115786118728-27g07vjhkr0gvmt680t079ekact85n9q.apps.googleusercontent.com";
       const DEFAULT_CLIENT_SECRET = "";
 
       const STORAGE_CID = "sukatv_gdrive_client_id";
@@ -310,12 +306,24 @@
         statusBox.classList.remove("hidden");
       }
 
+      function cleanToken(v) {
+        return (v || "").replace(/\s+/g, "");
+      }
+
       function getSavedCid() {
-        return (DEFAULT_CLIENT_ID || localStorage.getItem(STORAGE_CID) || "").trim();
+        const stored = cleanToken(localStorage.getItem(STORAGE_CID));
+        if (DEFAULT_CLIENT_ID) {
+          // Usar siempre el Client ID oficial salvo que el usuario guarde explícitamente otro válido distinto
+          if (stored && stored !== DEFAULT_CLIENT_ID && /^\d+-[a-zA-Z0-9_-]+\.apps\.googleusercontent\.com$/.test(stored)) {
+            return stored;
+          }
+          return DEFAULT_CLIENT_ID;
+        }
+        return stored;
       }
 
       function getSavedCs() {
-        return (DEFAULT_CLIENT_SECRET || localStorage.getItem(STORAGE_CS) || "").trim();
+        return cleanToken(DEFAULT_CLIENT_SECRET || localStorage.getItem(STORAGE_CS));
       }
 
       function encodeState(obj) {
@@ -429,16 +437,22 @@
         }
 
         googleLoginBtn.addEventListener("click", function () {
-          const cid = cidInput.value.trim() || getSavedCid();
-          const cs = csInput.value.trim() || getSavedCs();
-          if (!cid || !cid.includes(".apps.googleusercontent.com")) {
+          const cid = cleanToken(cidInput.value) || getSavedCid();
+          const cs = cleanToken(csInput.value) || getSavedCs();
+          if (!cid || !/^\d+-[a-zA-Z0-9_-]+\.apps\.googleusercontent\.com$/.test(cid)) {
             credsPanel.classList.remove("hidden");
-            showStatus("Ingresá un Google OAuth Client ID válido (termina en .apps.googleusercontent.com).", "err");
+            showStatus("Ingresá un Google OAuth Client ID válido (solo números-letras.apps.googleusercontent.com, sin espacios).", "err");
             return;
           }
-          localStorage.setItem(STORAGE_CID, cid);
+          if (cid !== DEFAULT_CLIENT_ID) {
+            localStorage.setItem(STORAGE_CID, cid);
+          } else {
+            localStorage.removeItem(STORAGE_CID);
+          }
           if (cs) {
             localStorage.setItem(STORAGE_CS, cs);
+          } else {
+            localStorage.removeItem(STORAGE_CS);
           }
 
           const state = encodeState({ t: qrHost, p: qrPin });
