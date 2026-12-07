@@ -1,9 +1,9 @@
 {
-  "versionCode": 270,
-  "versionName": "2.1.112",
-  "updatedAt": "2026-12-06 01:21:31",
+  "versionCode": 271,
+  "versionName": "2.1.113",
+  "updatedAt": "2026-12-07 01:02:59",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796530891473,
+  "catalogUpdatedAt": 1796616178865,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -19,9 +19,9 @@
     "added": [],
     "postersUpdated": [],
     "deleted": [],
-    "linksUpdated": ["TNT Sports Premium"],
+    "linksUpdated": ["TyC Sports", "Fox Sports", "Fox Sports 2", "Fox Sports 3", "ESPN Premium", "ESPN", "ESPN 2", "ESPN 3", "ESPN 4", "ESPN 5", "ESPN 6", "ESPN 7", "DirecTV Sports", "DirecTV Sports 2", "DirecTV Sports Plus", "HBO HD", "HBO 2 HD", "HBO Plus", "HBO Family", "HBO Signature", "HBO Xtreme", "HBO Pop", "HBO Mundi", "Comedy Central", "TNT", "Space", "Warner Bros TV 2", "Cinecanal", "Cinemax", "FX", "AXN", "Universal TV", "AMC", "Sony Channel", "Golden", "History", "History 2", "National Geographic", "Discovery Channel", "Animal Planet", "A&E", "Telemax", "Discovery ID", "Discovery Science", "Discovery Theater", "Discovery TLC", "Discovery Turbo", "Discovery World", "Cartoon Network", "Disney Channel", "Disney Junior", "Nickelodeon", "Nick Jr.", "Discovery Kids", "CM", "HTV"],
     "modified": []
   },
-  "changelog": "v2.1.112: Aviso automático de actualización al entrar y estabilidad total en canales de Fútbol HLS:\n• Comprobación automática de actualizaciones OTA cada vez que entrás o volvés a SukaTV en el Chromecast (sin tener que abrir la tuerca de Configuración), con 3 reintentos automáticos si el Wi-Fi recién despierta.\n• Solución de raíz a los cortes periódicos en el canal 18 de Fútbol (TNT Sports Premium) y canales Live HLS de segmentos largos (10 s): margen vivo inteligente según duración de segmento (22 s en ventana de 60 s / RFC 8216 3×targetDuration) y timeout de lectura de 9 s para absorber micro-picos Wi-Fi.",
-  "releaseNotes": "v2.1.112: Aviso automático de actualización al entrar y estabilidad total en canales de Fútbol HLS:\n• Comprobación automática de actualizaciones OTA cada vez que entrás o volvés a SukaTV en el Chromecast (sin tener que abrir la tuerca de Configuración), con 3 reintentos automáticos si el Wi-Fi recién despierta.\n• Solución de raíz a los cortes periódicos en el canal 18 de Fútbol (TNT Sports Premium) y canales Live HLS de segmentos largos (10 s): margen vivo inteligente según duración de segmento (22 s en ventana de 60 s / RFC 8216 3×targetDuration) y timeout de lectura de 9 s para absorber micro-picos Wi-Fi."
+  "changelog": "v2.1.113: Actualización completa y auto-actualizable de los 63 canales de PelisJuanita TV:\n• Nuevos extractores dinámicos sin CAPTCHA para el upgrade de PelisJuanita (`servers/m3u.php` directo sin proxy, `servers/golden.php` 1080p ClearKey, `servers/zapster.php`, `hzplayer.php`, `la18hd.su`, `msvhub.sbs` 1080p con validación automática de clave `default_KID` anti-pantalla negra).\n• Reparación de raíz en deportes (`m6foot.click/player/2/` sobre nodos `edge*.candyshop.st` y `ksdjugfsddeports/saohgdasregions` sobre `:9092/playlist.php`), manteniendo renovación automática de enlaces y tokens.\n• Catálogo sincronizado en los 63 canales de Fútbol, HBO, Cine, Documentales, Infantil y Música eliminando servidores caídos (`cvatt.php` / `streamx305`).",
+  "releaseNotes": "v2.1.113: Actualización completa y auto-actualizable de los 63 canales de PelisJuanita TV:\n• Nuevos extractores dinámicos sin CAPTCHA para el upgrade de PelisJuanita (`servers/m3u.php` directo sin proxy, `servers/golden.php` 1080p ClearKey, `servers/zapster.php`, `hzplayer.php`, `la18hd.su`, `msvhub.sbs` 1080p con validación automática de clave `default_KID` anti-pantalla negra).\n• Reparación de raíz en deportes (`m6foot.click/player/2/` sobre nodos `edge*.candyshop.st` y `ksdjugfsddeports/saohgdasregions` sobre `:9092/playlist.php`), manteniendo renovación automática de enlaces y tokens.\n• Catálogo sincronizado en los 63 canales de Fútbol, HBO, Cine, Documentales, Infantil y Música eliminando servidores caídos (`cvatt.php` / `streamx305`)."
 }
