@@ -1,9 +1,9 @@
 {
-  "versionCode": 292,
-  "versionName": "2.1.134",
-  "updatedAt": "2026-12-08 10:22:50",
+  "versionCode": 293,
+  "versionName": "2.1.135",
+  "updatedAt": "2026-12-08 10:50:20",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796736170109,
+  "catalogUpdatedAt": 1796737820520,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.134: Nuevo proveedor RepelisHD (Latino, Castellano y Subtitulado) y mejoras de animes:\n• Sumado el proveedor RepelisHD para Películas, Series y Animes con sus 3 versiones de audio (Latino, Castellano y Subtitulado) y reproducción directa HLS en HD, manteniendo intactos todos los proveedores anteriores.\n• Cada temporada y OVA de anime mantiene su propia ficha independiente con géneros reales y búsqueda sin duplicados bilingües.\n• Relacionados sin títulos \"null\" ni duplicados, encuadre exacto al abrir fichas relacionadas y barra de temporadas instantánea.",
-  "releaseNotes": "v2.1.134: Nuevo proveedor RepelisHD (Latino, Castellano y Subtitulado) y mejoras de animes:\n• Sumado el proveedor RepelisHD para Películas, Series y Animes con sus 3 versiones de audio (Latino, Castellano y Subtitulado) y reproducción directa HLS en HD, manteniendo intactos todos los proveedores anteriores.\n• Cada temporada y OVA de anime mantiene su propia ficha independiente con géneros reales y búsqueda sin duplicados bilingües.\n• Relacionados sin títulos \"null\" ni duplicados, encuadre exacto al abrir fichas relacionadas y barra de temporadas instantánea."
+  "changelog": "v2.1.135: Corrección de raíz en extracción de RepelisHD (XSerie, XMovie y MediaFire):\n• Solucionado el error de extracción en series clásicas, telenovelas, películas y animes de RepelisHD cuyo servidor principal es XSerie, XMovie o MediaFire (como Carrusel 1989 y miles de títulos del catálogo).\n• Soporte nativo directo en el reproductor para los streams HLS dinámicos de UnlimPlay y enlaces directos de MediaFire (MKV/MP4) en Latino, Castellano y Subtitulado, manteniendo intactos todos los demás proveedores.",
+  "releaseNotes": "v2.1.135: Corrección de raíz en extracción de RepelisHD (XSerie, XMovie y MediaFire):\n• Solucionado el error de extracción en series clásicas, telenovelas, películas y animes de RepelisHD cuyo servidor principal es XSerie, XMovie o MediaFire (como Carrusel 1989 y miles de títulos del catálogo).\n• Soporte nativo directo en el reproductor para los streams HLS dinámicos de UnlimPlay y enlaces directos de MediaFire (MKV/MP4) en Latino, Castellano y Subtitulado, manteniendo intactos todos los demás proveedores."
 }
