@@ -1,9 +1,9 @@
 {
-  "versionCode": 293,
-  "versionName": "2.1.135",
-  "updatedAt": "2026-12-08 10:50:20",
+  "versionCode": 294,
+  "versionName": "2.1.136",
+  "updatedAt": "2026-12-08 11:17:46",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796737820520,
+  "catalogUpdatedAt": 1796739466548,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.135: Corrección de raíz en extracción de RepelisHD (XSerie, XMovie y MediaFire):\n• Solucionado el error de extracción en series clásicas, telenovelas, películas y animes de RepelisHD cuyo servidor principal es XSerie, XMovie o MediaFire (como Carrusel 1989 y miles de títulos del catálogo).\n• Soporte nativo directo en el reproductor para los streams HLS dinámicos de UnlimPlay y enlaces directos de MediaFire (MKV/MP4) en Latino, Castellano y Subtitulado, manteniendo intactos todos los demás proveedores.",
-  "releaseNotes": "v2.1.135: Corrección de raíz en extracción de RepelisHD (XSerie, XMovie y MediaFire):\n• Solucionado el error de extracción en series clásicas, telenovelas, películas y animes de RepelisHD cuyo servidor principal es XSerie, XMovie o MediaFire (como Carrusel 1989 y miles de títulos del catálogo).\n• Soporte nativo directo en el reproductor para los streams HLS dinámicos de UnlimPlay y enlaces directos de MediaFire (MKV/MP4) en Latino, Castellano y Subtitulado, manteniendo intactos todos los demás proveedores."
+  "changelog": "v2.1.136: Solución definitiva a timeouts de conexión y extracción en RepelisHD (Carrusel 1989 y más):\n• Priorizada la conexión IPv4 rápida con respaldo IPv6 intercalado en DNS, eliminando demoras de 4-5s en rutas IPv6 degradadas de Cloudflare (RepelisHD, AnimeAV1, PelisPop y Kimera).\n• Eliminado el envenenamiento de caché tras cancelaciones o timeouts en RepelisHD, con reintento automático tras rotación de IP y prioridad no bloqueante en el pool de red.\n• Soporte completo de hasta 500 episodios por temporada para series largas y telenovelas clásicas como Carrusel (358 capítulos).",
+  "releaseNotes": "v2.1.136: Solución definitiva a timeouts de conexión y extracción en RepelisHD (Carrusel 1989 y más):\n• Priorizada la conexión IPv4 rápida con respaldo IPv6 intercalado en DNS, eliminando demoras de 4-5s en rutas IPv6 degradadas de Cloudflare (RepelisHD, AnimeAV1, PelisPop y Kimera).\n• Eliminado el envenenamiento de caché tras cancelaciones o timeouts en RepelisHD, con reintento automático tras rotación de IP y prioridad no bloqueante en el pool de red.\n• Soporte completo de hasta 500 episodios por temporada para series largas y telenovelas clásicas como Carrusel (358 capítulos)."
 }
