@@ -1,9 +1,9 @@
 {
   "versionCode": 286,
   "versionName": "2.1.128",
-  "updatedAt": "2026-12-07 20:51:02",
+  "updatedAt": "2026-12-07 21:03:32",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796687462560,
+  "catalogUpdatedAt": 1796688211826,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -18,9 +18,9 @@
   "changes": {
     "added": [],
     "postersUpdated": [],
-    "deleted": [],
+    "deleted": ["Categoría eliminada: Anime Destacado CinRoom", "Categoría eliminada: Sátira", "Categoría eliminada: Series Destacadas CinRoom", "Categoría eliminada: Películas de Animación", "Categoría eliminada: Marvel y DC", "Categoría eliminada: Estrenos y Destacados CinRoom"],
     "linksUpdated": [],
-    "modified": []
+    "modified": ["La Tumba de las Luciérnagas", "El increíble castillo vagabundo", "El rey león", "Ne Zha 2: El Renacer del Alma", "Soul", "GOAT: La cabra que cambió el juego", "Flow", "Cómo entrenar a tu dragón", "Isla de perros", "Shrek", "Spirit: El corcel indomable", "Sonic 3: La película", "Blue Lock: Episodio Nagi", "Los tipos malos 2", "Elementos", "Super Mario Bros. La película", "Moana: Un mar de aventuras", "IntensaMente 2", "Los Tipos Malos", "Wallace y Gromit: La venganza se sirve con plumas", "Las aventuras de Dog Man", "¡Patos!", "Shrek 2", "Leo", "Red", "Deadpool", "Deadpool & Wolverine", "Deadpool 2", "Capitán América: Civil War", "El Escuadrón Suicida", "Thunderbolts*", "Capitán América: El Primer Vengador", "Venom", "Flash", "Batman vs Superman: El Origen de la Justicia", "Milagro en la celda 7", "Mente indomable", "Coyote vs. Acme", "Obsesión", "Palmer", "Intriga", "La Odisea", "Oppenheimer", "Sonido de Libertad", "Las ovejas detectives", "El Pacto", "El Guardián: Último refugio", "Godzilla Minus Zero", "Depredador: La presa", "Resident Evil: Noche cero", "Máquina de guerra", "Paddington 2", "El secreto de Adaline", "Solo Mio", "Búsqueda implacable", "Un Lugar En Silencio", "El vengador", "Sisu", "CJ7: Juguete del espacio", "Beekeeper: Sentencia de muerte", "La casa de David", "What If...?", "Malcolm in the Middle: La vida sigue siendo injusta", "Adolescencia", "Comando de Criaturas", "Marvel Zombies", "Indomable", "El Joven Sheldon", "Vinland Saga", "Kaiju No. 8", "Avatar: La Leyenda de Korra", "Akame ga Kill!", "Sakamoto Days", "Digimon Frontier", "The Future Diary", "La Vida Moderna de Rocko", "Animaniacs", "Los Simpson", "Futurama", "Rick and Morty", "Padre de Familia (Family Guy)", "South Park", "Rooster Fighter", "Tatsuki Fujimoto 17-26", "You and I Are Polar Opposites", "SPY×FAMILY", "Mob Psycho 100", "TONIKAWA: Over The Moon For You", "How to Keep a Mummy"]
   },
   "changelog": "v2.1.128: La usurpadora (1998) completa en máxima calidad + nueva ficha de detalles:\n• Añadidos los 102 capítulos completos y verificados en orden de La usurpadora (1998) más los 2 especiales de Más allá de la usurpadora desde OK.ru, con títulos oficiales y sinopsis en español de TMDB.\n• Extractor de OK.ru optimizado para seleccionar siempre la máxima resolución disponible desde el primer segundo (sin iniciar en 240p/144p).\n• Nuevo menú horizontal de ficha (Temporadas | Relacionados | Recomendados), tarjetas anchas de episodios limpias con indicador giratorio en Cap. N, reparto completo multi-temporada y tags sin recuadro gris.",
   "releaseNotes": "v2.1.128: La usurpadora (1998) completa en máxima calidad + nueva ficha de detalles:\n• Añadidos los 102 capítulos completos y verificados en orden de La usurpadora (1998) más los 2 especiales de Más allá de la usurpadora desde OK.ru, con títulos oficiales y sinopsis en español de TMDB.\n• Extractor de OK.ru optimizado para seleccionar siempre la máxima resolución disponible desde el primer segundo (sin iniciar en 240p/144p).\n• Nuevo menú horizontal de ficha (Temporadas | Relacionados | Recomendados), tarjetas anchas de episodios limpias con indicador giratorio en Cap. N, reparto completo multi-temporada y tags sin recuadro gris."
