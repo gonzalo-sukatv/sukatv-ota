@@ -1,9 +1,9 @@
 {
-  "versionCode": 296,
-  "versionName": "2.1.138",
-  "updatedAt": "2026-12-08 12:21:21",
+  "versionCode": 297,
+  "versionName": "2.1.139",
+  "updatedAt": "2026-12-08 14:54:11",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796743281474,
+  "catalogUpdatedAt": 1796752451218,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.138: Carga limpia de fichas, Relacionados de una sola vez y corrección de metadatos en animes:\n• Eliminado el parpadeo inicial \"Temporadas\" -> \"Temporada\" al entrar en títulos de una sola temporada: la barra aparece directamente con el texto definitivo al terminar la carga.\n• Relacionados y Recomendados ahora cargan toda la grilla unificada de una sola vez sin saltos ni tandas progresivas.\n• Corregida la clasificación errónea como Temporada 0 (OVA) en animes de serie TV (como Shokugeki no Soma), restaurando automáticamente sus nombres, descripciones y miniaturas oficiales de cada capítulo.",
-  "releaseNotes": "v2.1.138: Carga limpia de fichas, Relacionados de una sola vez y corrección de metadatos en animes:\n• Eliminado el parpadeo inicial \"Temporadas\" -> \"Temporada\" al entrar en títulos de una sola temporada: la barra aparece directamente con el texto definitivo al terminar la carga.\n• Relacionados y Recomendados ahora cargan toda la grilla unificada de una sola vez sin saltos ni tandas progresivas.\n• Corregida la clasificación errónea como Temporada 0 (OVA) en animes de serie TV (como Shokugeki no Soma), restaurando automáticamente sus nombres, descripciones y miniaturas oficiales de cada capítulo."
+  "changelog": "v2.1.139: Sincronización exacta de subtítulos en animes, personalización en vivo, barras de capítulos vistos y paso automático al siguiente capítulo:\n• Corregido el desfase de subtítulos en servidores Directo de anime (como Gridman Universe): cada servidor ahora usa únicamente el subtítulo sincronizado de su propio proveedor sin mezclar pistas de otros servidores.\n• Nueva opción \"Configurar subtitulados\" en animes (a la izquierda de \"Mejor servidor\" dentro de Servidores Subtitulados) para ajustar en vivo el tamaño, tipo de letra, fondo, color de texto y sincronización (±0.25s).\n• Guardado persistente por capítulo: todos los episodios vistos en Series, Animes y Animaciones conservan su barra roja de progreso sin borrarse al pasar al capítulo siguiente.\n• Corregido el salto automático al siguiente capítulo (Modo Maratón) para que funcione de forma continua capítulo tras capítulo en toda la aplicación.",
+  "releaseNotes": "v2.1.139: Sincronización exacta de subtítulos en animes, personalización en vivo, barras de capítulos vistos y paso automático al siguiente capítulo:\n• Corregido el desfase de subtítulos en servidores Directo de anime (como Gridman Universe): cada servidor ahora usa únicamente el subtítulo sincronizado de su propio proveedor sin mezclar pistas de otros servidores.\n• Nueva opción \"Configurar subtitulados\" en animes (a la izquierda de \"Mejor servidor\" dentro de Servidores Subtitulados) para ajustar en vivo el tamaño, tipo de letra, fondo, color de texto y sincronización (±0.25s).\n• Guardado persistente por capítulo: todos los episodios vistos en Series, Animes y Animaciones conservan su barra roja de progreso sin borrarse al pasar al capítulo siguiente.\n• Corregido el salto automático al siguiente capítulo (Modo Maratón) para que funcione de forma continua capítulo tras capítulo en toda la aplicación."
 }
