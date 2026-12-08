@@ -1,9 +1,9 @@
 {
-  "versionCode": 289,
-  "versionName": "2.1.131",
-  "updatedAt": "2026-12-07 23:26:09",
+  "versionCode": 290,
+  "versionName": "2.1.132",
+  "updatedAt": "2026-12-08 01:04:39",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796696769299,
+  "catalogUpdatedAt": 1796702678963,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.131: Cambio instantáneo en la barra de temporadas y carga limpia de capítulos:\n• Corregido el remarque azul en la barra de temporadas: al avanzar o retroceder entre temporadas, la temporada anterior se apaga al instante sin quedar marcada.\n• Carga mucho más rápida y prolija de capítulos: los títulos, sinopsis y capturas oficiales se descargan en paralelo y los episodios aparecen recién cuando toda la información está completa (sin mostrar contenido genérico antes).\n• Navegación suave de temporadas largas sin saltos bruscos ni rebote del foco, temporadas exactas en animaciones y nueva ficha de detalles.",
-  "releaseNotes": "v2.1.131: Cambio instantáneo en la barra de temporadas y carga limpia de capítulos:\n• Corregido el remarque azul en la barra de temporadas: al avanzar o retroceder entre temporadas, la temporada anterior se apaga al instante sin quedar marcada.\n• Carga mucho más rápida y prolija de capítulos: los títulos, sinopsis y capturas oficiales se descargan en paralelo y los episodios aparecen recién cuando toda la información está completa (sin mostrar contenido genérico antes).\n• Navegación suave de temporadas largas sin saltos bruscos ni rebote del foco, temporadas exactas en animaciones y nueva ficha de detalles."
+  "changelog": "v2.1.132: Relacionados sin duplicados ni títulos null y encuadre exacto al abrir fichas:\n• Eliminados los títulos \"null\" y cortos promocionales sin puntaje en Relacionados/Recomendados, y mejorada la deduplicación cruzada para que una misma película o temporada (en español, inglés o romaji) no aparezca repetida.\n• Corregido el encuadre al entrar a un título desde Relacionados o Recomendados: ahora la nueva ficha siempre inicia arriba de todo con su margen superior completo.\n• Cambio instantáneo en la barra de temporadas sin remarque azul rezagado y carga en paralelo de capítulos sin parpadeo de contenido genérico.",
+  "releaseNotes": "v2.1.132: Relacionados sin duplicados ni títulos null y encuadre exacto al abrir fichas:\n• Eliminados los títulos \"null\" y cortos promocionales sin puntaje en Relacionados/Recomendados, y mejorada la deduplicación cruzada para que una misma película o temporada (en español, inglés o romaji) no aparezca repetida.\n• Corregido el encuadre al entrar a un título desde Relacionados o Recomendados: ahora la nueva ficha siempre inicia arriba de todo con su margen superior completo.\n• Cambio instantáneo en la barra de temporadas sin remarque azul rezagado y carga en paralelo de capítulos sin parpadeo de contenido genérico."
 }
