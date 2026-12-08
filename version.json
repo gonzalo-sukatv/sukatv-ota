@@ -1,9 +1,9 @@
 {
-  "versionCode": 288,
-  "versionName": "2.1.130",
-  "updatedAt": "2026-12-07 23:00:13",
+  "versionCode": 289,
+  "versionName": "2.1.131",
+  "updatedAt": "2026-12-07 23:26:09",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796695213387,
+  "catalogUpdatedAt": 1796696769299,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.130: Navegación suave de temporadas largas, temporadas exactas en animaciones y nueva ficha:\n• Corregido el desplazamiento de la barra horizontal de temporadas en series extensas (como Los Simpson): ahora avanza de a una temporada suavemente sin saltos bruscos ni rebote visual del foco al retroceder.\n• Temporadas oficiales exactas en animaciones (como Un Show Más, Hora de Aventura, Futurama y Rick y Morty) con alineación automática por título en español.\n• La usurpadora (1998) completa (102 capítulos ordenados + 2 especiales Más allá de la usurpadora en máxima calidad) y nueva ficha horizontal con reparto completo, tags limpios y recuadro Cap. N de tamaño fijo al cargar.",
-  "releaseNotes": "v2.1.130: Navegación suave de temporadas largas, temporadas exactas en animaciones y nueva ficha:\n• Corregido el desplazamiento de la barra horizontal de temporadas en series extensas (como Los Simpson): ahora avanza de a una temporada suavemente sin saltos bruscos ni rebote visual del foco al retroceder.\n• Temporadas oficiales exactas en animaciones (como Un Show Más, Hora de Aventura, Futurama y Rick y Morty) con alineación automática por título en español.\n• La usurpadora (1998) completa (102 capítulos ordenados + 2 especiales Más allá de la usurpadora en máxima calidad) y nueva ficha horizontal con reparto completo, tags limpios y recuadro Cap. N de tamaño fijo al cargar."
+  "changelog": "v2.1.131: Cambio instantáneo en la barra de temporadas y carga limpia de capítulos:\n• Corregido el remarque azul en la barra de temporadas: al avanzar o retroceder entre temporadas, la temporada anterior se apaga al instante sin quedar marcada.\n• Carga mucho más rápida y prolija de capítulos: los títulos, sinopsis y capturas oficiales se descargan en paralelo y los episodios aparecen recién cuando toda la información está completa (sin mostrar contenido genérico antes).\n• Navegación suave de temporadas largas sin saltos bruscos ni rebote del foco, temporadas exactas en animaciones y nueva ficha de detalles.",
+  "releaseNotes": "v2.1.131: Cambio instantáneo en la barra de temporadas y carga limpia de capítulos:\n• Corregido el remarque azul en la barra de temporadas: al avanzar o retroceder entre temporadas, la temporada anterior se apaga al instante sin quedar marcada.\n• Carga mucho más rápida y prolija de capítulos: los títulos, sinopsis y capturas oficiales se descargan en paralelo y los episodios aparecen recién cuando toda la información está completa (sin mostrar contenido genérico antes).\n• Navegación suave de temporadas largas sin saltos bruscos ni rebote del foco, temporadas exactas en animaciones y nueva ficha de detalles."
 }
