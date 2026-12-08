@@ -1,9 +1,9 @@
 {
-  "versionCode": 291,
-  "versionName": "2.1.133",
-  "updatedAt": "2026-12-08 01:32:29",
+  "versionCode": 292,
+  "versionName": "2.1.134",
+  "updatedAt": "2026-12-08 10:22:50",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796704349198,
+  "catalogUpdatedAt": 1796736170109,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.133: Fichas individuales por temporada en animes y búsqueda sin duplicados:\n• Cada temporada y OVA de anime ahora mantiene su propia ficha independiente (con su portada, sinopsis, géneros reales y capítulos exactos sin mezclar otras temporadas; las demás temporadas y películas se navegan desde Relacionados).\n• Corregidos los duplicados bilingües en la búsqueda de animes (inglés vs romaji, ej. Masamune-kun's Revenge / Masamune-kun no Revenge) preservando cada temporada y OVA por separado.\n• Eliminados títulos \"null\" y duplicados en Relacionados/Recomendados, encuadre exacto arriba al abrir fichas desde Relacionados, barra de temporadas sin remarque azul rezagado y carga limpia de capítulos.",
-  "releaseNotes": "v2.1.133: Fichas individuales por temporada en animes y búsqueda sin duplicados:\n• Cada temporada y OVA de anime ahora mantiene su propia ficha independiente (con su portada, sinopsis, géneros reales y capítulos exactos sin mezclar otras temporadas; las demás temporadas y películas se navegan desde Relacionados).\n• Corregidos los duplicados bilingües en la búsqueda de animes (inglés vs romaji, ej. Masamune-kun's Revenge / Masamune-kun no Revenge) preservando cada temporada y OVA por separado.\n• Eliminados títulos \"null\" y duplicados en Relacionados/Recomendados, encuadre exacto arriba al abrir fichas desde Relacionados, barra de temporadas sin remarque azul rezagado y carga limpia de capítulos."
+  "changelog": "v2.1.134: Nuevo proveedor RepelisHD (Latino, Castellano y Subtitulado) y mejoras de animes:\n• Sumado el proveedor RepelisHD para Películas, Series y Animes con sus 3 versiones de audio (Latino, Castellano y Subtitulado) y reproducción directa HLS en HD, manteniendo intactos todos los proveedores anteriores.\n• Cada temporada y OVA de anime mantiene su propia ficha independiente con géneros reales y búsqueda sin duplicados bilingües.\n• Relacionados sin títulos \"null\" ni duplicados, encuadre exacto al abrir fichas relacionadas y barra de temporadas instantánea.",
+  "releaseNotes": "v2.1.134: Nuevo proveedor RepelisHD (Latino, Castellano y Subtitulado) y mejoras de animes:\n• Sumado el proveedor RepelisHD para Películas, Series y Animes con sus 3 versiones de audio (Latino, Castellano y Subtitulado) y reproducción directa HLS en HD, manteniendo intactos todos los proveedores anteriores.\n• Cada temporada y OVA de anime mantiene su propia ficha independiente con géneros reales y búsqueda sin duplicados bilingües.\n• Relacionados sin títulos \"null\" ni duplicados, encuadre exacto al abrir fichas relacionadas y barra de temporadas instantánea."
 }
