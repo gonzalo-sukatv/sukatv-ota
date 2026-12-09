@@ -1,9 +1,9 @@
 {
-  "versionCode": 297,
-  "versionName": "2.1.139",
-  "updatedAt": "2026-12-08 14:54:11",
+  "versionCode": 298,
+  "versionName": "2.1.140",
+  "updatedAt": "2026-12-09 05:08:32",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796752451218,
+  "catalogUpdatedAt": 1796803711989,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.139: Sincronización exacta de subtítulos en animes, personalización en vivo, barras de capítulos vistos y paso automático al siguiente capítulo:\n• Corregido el desfase de subtítulos en servidores Directo de anime (como Gridman Universe): cada servidor ahora usa únicamente el subtítulo sincronizado de su propio proveedor sin mezclar pistas de otros servidores.\n• Nueva opción \"Configurar subtitulados\" en animes (a la izquierda de \"Mejor servidor\" dentro de Servidores Subtitulados) para ajustar en vivo el tamaño, tipo de letra, fondo, color de texto y sincronización (±0.25s).\n• Guardado persistente por capítulo: todos los episodios vistos en Series, Animes y Animaciones conservan su barra roja de progreso sin borrarse al pasar al capítulo siguiente.\n• Corregido el salto automático al siguiente capítulo (Modo Maratón) para que funcione de forma continua capítulo tras capítulo en toda la aplicación.",
-  "releaseNotes": "v2.1.139: Sincronización exacta de subtítulos en animes, personalización en vivo, barras de capítulos vistos y paso automático al siguiente capítulo:\n• Corregido el desfase de subtítulos en servidores Directo de anime (como Gridman Universe): cada servidor ahora usa únicamente el subtítulo sincronizado de su propio proveedor sin mezclar pistas de otros servidores.\n• Nueva opción \"Configurar subtitulados\" en animes (a la izquierda de \"Mejor servidor\" dentro de Servidores Subtitulados) para ajustar en vivo el tamaño, tipo de letra, fondo, color de texto y sincronización (±0.25s).\n• Guardado persistente por capítulo: todos los episodios vistos en Series, Animes y Animaciones conservan su barra roja de progreso sin borrarse al pasar al capítulo siguiente.\n• Corregido el salto automático al siguiente capítulo (Modo Maratón) para que funcione de forma continua capítulo tras capítulo en toda la aplicación."
+  "changelog": "v2.1.140:\n• Nuevo diseño en Buscar con portadas más limpias, año y puntuación.\n• Resultados de búsqueda mejorados: se corrigieron títulos repetidos, nombres cortados y años o puntajes incorrectos.\n• Subtítulos en español e inglés disponibles en todo el contenido, con acceso rápido junto a Servidores.\n• Carga mucho más rápida de Relacionados y Recomendados.\n• Mejoras en capítulos: nombres y descripciones en español, portada de respaldo cuando falta imagen y etiquetas más limpias.\n• Correcciones generales al entrar a un título y al reproducir animes.",
+  "releaseNotes": "v2.1.140:\n• Nuevo diseño en Buscar con portadas más limpias, año y puntuación.\n• Resultados de búsqueda mejorados: se corrigieron títulos repetidos, nombres cortados y años o puntajes incorrectos.\n• Subtítulos en español e inglés disponibles en todo el contenido, con acceso rápido junto a Servidores.\n• Carga mucho más rápida de Relacionados y Recomendados.\n• Mejoras en capítulos: nombres y descripciones en español, portada de respaldo cuando falta imagen y etiquetas más limpias.\n• Correcciones generales al entrar a un título y al reproducir animes."
 }
