@@ -1,9 +1,9 @@
 {
-  "versionCode": 299,
-  "versionName": "2.1.141",
-  "updatedAt": "2026-12-09 22:17:45",
+  "versionCode": 300,
+  "versionName": "2.1.142",
+  "updatedAt": "2026-12-10 12:15:53",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796865465374,
+  "catalogUpdatedAt": 1796915753525,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.141:\n• Nuevo diseño más limpio y moderno en toda la aplicación, con mejor tamaño de portadas y fondo oscuro renovado.\n• Nueva sección de TV en vivo sin recuadros, con reproductor más grande, categorías más claras, clima compacto y acceso rápido a Señal y Favorito.\n• Nueva sección de Buscar con teclado renovado, sugerencias mientras escribís y cambio instantáneo entre Películas, Series y Animaciones.\n• Carga mucho más rápida al iniciar películas, series y capítulos de anime.\n• Mejoras en Continuar viendo e Historial, con imagen de cada capítulo y sin títulos repetidos.\n• Desplazamiento más fluido al recorrer categorías y mejoras visuales en la ficha de cada título.",
-  "releaseNotes": "v2.1.141:\n• Nuevo diseño más limpio y moderno en toda la aplicación, con mejor tamaño de portadas y fondo oscuro renovado.\n• Nueva sección de TV en vivo sin recuadros, con reproductor más grande, categorías más claras, clima compacto y acceso rápido a Señal y Favorito.\n• Nueva sección de Buscar con teclado renovado, sugerencias mientras escribís y cambio instantáneo entre Películas, Series y Animaciones.\n• Carga mucho más rápida al iniciar películas, series y capítulos de anime.\n• Mejoras en Continuar viendo e Historial, con imagen de cada capítulo y sin títulos repetidos.\n• Desplazamiento más fluido al recorrer categorías y mejoras visuales en la ficha de cada título."
+  "changelog": "v2.1.142:\n• Nuevo diseño del reproductor, más limpio y cómodo, con menú lateral, acceso rápido a la barra inferior y lista de capítulos fija donde estás mirando.\n• Sección de Google Drive renovada con el mismo estilo de la aplicación, organizada en Películas y Animaciones.\n• Ficha completa en cada título de Drive con la pestaña Mi Drive para acceder rápido a tus otros videos, sin mezclarlos con el historial ni Continuar viendo.\n• Nuevas opciones al mantener apretado un título en Drive: cambiar el nombre con sugerencias mientras escribís, moverlo de lugar o fila, o quitarlo y recuperarlo al sincronizar.\n• Cambio de audio y subtítulos en el reproductor para tus videos de Drive.\n• Navegación más precisa en filas horizontales (nunca enfoca tarjetas cortadas), mejoras visuales en botones y vista previa de TV en vivo con esquinas redondeadas sin franjas negras.",
+  "releaseNotes": "v2.1.142:\n• Nuevo diseño del reproductor, más limpio y cómodo, con menú lateral, acceso rápido a la barra inferior y lista de capítulos fija donde estás mirando.\n• Sección de Google Drive renovada con el mismo estilo de la aplicación, organizada en Películas y Animaciones.\n• Ficha completa en cada título de Drive con la pestaña Mi Drive para acceder rápido a tus otros videos, sin mezclarlos con el historial ni Continuar viendo.\n• Nuevas opciones al mantener apretado un título en Drive: cambiar el nombre con sugerencias mientras escribís, moverlo de lugar o fila, o quitarlo y recuperarlo al sincronizar.\n• Cambio de audio y subtítulos en el reproductor para tus videos de Drive.\n• Navegación más precisa en filas horizontales (nunca enfoca tarjetas cortadas), mejoras visuales en botones y vista previa de TV en vivo con esquinas redondeadas sin franjas negras."
 }
