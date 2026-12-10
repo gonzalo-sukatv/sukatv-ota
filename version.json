@@ -1,9 +1,9 @@
 {
-  "versionCode": 300,
-  "versionName": "2.1.142",
-  "updatedAt": "2026-12-10 12:15:53",
+  "versionCode": 301,
+  "versionName": "2.1.143",
+  "updatedAt": "2026-12-10 16:14:02",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796915753525,
+  "catalogUpdatedAt": 1796930041983,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.142:\n• Nuevo diseño del reproductor, más limpio y cómodo, con menú lateral, acceso rápido a la barra inferior y lista de capítulos fija donde estás mirando.\n• Sección de Google Drive renovada con el mismo estilo de la aplicación, organizada en Películas y Animaciones.\n• Ficha completa en cada título de Drive con la pestaña Mi Drive para acceder rápido a tus otros videos, sin mezclarlos con el historial ni Continuar viendo.\n• Nuevas opciones al mantener apretado un título en Drive: cambiar el nombre con sugerencias mientras escribís, moverlo de lugar o fila, o quitarlo y recuperarlo al sincronizar.\n• Cambio de audio y subtítulos en el reproductor para tus videos de Drive.\n• Navegación más precisa en filas horizontales (nunca enfoca tarjetas cortadas), mejoras visuales en botones y vista previa de TV en vivo con esquinas redondeadas sin franjas negras.",
-  "releaseNotes": "v2.1.142:\n• Nuevo diseño del reproductor, más limpio y cómodo, con menú lateral, acceso rápido a la barra inferior y lista de capítulos fija donde estás mirando.\n• Sección de Google Drive renovada con el mismo estilo de la aplicación, organizada en Películas y Animaciones.\n• Ficha completa en cada título de Drive con la pestaña Mi Drive para acceder rápido a tus otros videos, sin mezclarlos con el historial ni Continuar viendo.\n• Nuevas opciones al mantener apretado un título en Drive: cambiar el nombre con sugerencias mientras escribís, moverlo de lugar o fila, o quitarlo y recuperarlo al sincronizar.\n• Cambio de audio y subtítulos en el reproductor para tus videos de Drive.\n• Navegación más precisa en filas horizontales (nunca enfoca tarjetas cortadas), mejoras visuales en botones y vista previa de TV en vivo con esquinas redondeadas sin franjas negras."
+  "changelog": "v2.1.143:\n• Reproducción mucho más fluida para películas 4K pesadas en Google Drive, evitando trabas y cortes incluso en películas largas.\n• Mejora de velocidad en los servidores de anime para que carguen y se reproduzcan sin pausas.\n• Se agregó una nueva opción de servidor rápido para anime y se eliminaron servidores repetidos.",
+  "releaseNotes": "v2.1.143:\n• Reproducción mucho más fluida para películas 4K pesadas en Google Drive, evitando trabas y cortes incluso en películas largas.\n• Mejora de velocidad en los servidores de anime para que carguen y se reproduzcan sin pausas.\n• Se agregó una nueva opción de servidor rápido para anime y se eliminaron servidores repetidos."
 }
