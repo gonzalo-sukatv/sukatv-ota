@@ -1,9 +1,9 @@
 {
-  "versionCode": 302,
-  "versionName": "2.1.144",
-  "updatedAt": "2026-12-11 09:31:33",
+  "versionCode": 303,
+  "versionName": "2.1.145",
+  "updatedAt": "2026-12-11 21:17:13",
   "catalogUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/manual_catalog.json",
-  "catalogUpdatedAt": 1796992293395,
+  "catalogUpdatedAt": 1797034632928,
   "apkUrl": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV7a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-armeabi-v7a-release.apk",
   "apkUrlV8a": "https://raw.githubusercontent.com/gonzalo-sukatv/sukatv-ota/main/SukaTV-arm64-v8a-release.apk",
@@ -22,6 +22,6 @@
     "linksUpdated": [],
     "modified": []
   },
-  "changelog": "v2.1.144:\n• Se sumaron más opciones de servidores para películas, series y animaciones, y se mejoró la carga para que aparezcan todos al entrar por primera vez.\n• Mejor navegación en el menú de Servidores del reproductor: ahora baja sin trabas, empieza siempre desde arriba y permite cambiar de idioma con las flechas izquierda y derecha.\n• Desplazamiento mucho más fluido al subir y bajar rápido por Inicio, Películas, Series y Animaciones.\n• Gran mejora en películas pesadas 4K de Google Drive: ahora se escuchan todas las pistas de audio, funcionan los subtítulos y se reproducen sin trabas ni cortes.\n\nContenido añadido:\n• Actualización general del catálogo",
-  "releaseNotes": "v2.1.144:\n• Se sumaron más opciones de servidores para películas, series y animaciones, y se mejoró la carga para que aparezcan todos al entrar por primera vez.\n• Mejor navegación en el menú de Servidores del reproductor: ahora baja sin trabas, empieza siempre desde arriba y permite cambiar de idioma con las flechas izquierda y derecha.\n• Desplazamiento mucho más fluido al subir y bajar rápido por Inicio, Películas, Series y Animaciones.\n• Gran mejora en películas pesadas 4K de Google Drive: ahora se escuchan todas las pistas de audio, funcionan los subtítulos y se reproducen sin trabas ni cortes.\n\nContenido añadido:\n• Actualización general del catálogo"
+  "changelog": "v2.1.145:\n• Desplazamiento más fluido por las categorías de TV y al subir o bajar rápido en Inicio, Películas, Series y Animaciones sin que desaparezcan las carátulas.\n• Más fotos de actores en la sección Reparto.\n• Nuevo servidor en español y mejor carga de capítulos para series y películas (incluyendo Violetta y más contenido latino).\n• Nuevo diseño en la vista previa de TV: el logo y nombre del canal pasan abajo para no tapar nunca el marcador en los partidos de fútbol.\n\nContenido añadido:\n• Actualización general del catálogo",
+  "releaseNotes": "v2.1.145:\n• Desplazamiento más fluido por las categorías de TV y al subir o bajar rápido en Inicio, Películas, Series y Animaciones sin que desaparezcan las carátulas.\n• Más fotos de actores en la sección Reparto.\n• Nuevo servidor en español y mejor carga de capítulos para series y películas (incluyendo Violetta y más contenido latino).\n• Nuevo diseño en la vista previa de TV: el logo y nombre del canal pasan abajo para no tapar nunca el marcador en los partidos de fútbol.\n\nContenido añadido:\n• Actualización general del catálogo"
 }
